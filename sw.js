@@ -1,5 +1,5 @@
 /* Trio Road 오프라인 캐시: 게임 파일은 저장해 두고, 새 버전이 있으면 다음 실행 때 반영 */
-const CACHE='trio-road-v2';
+const CACHE='trio-road-v4';
 const FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
