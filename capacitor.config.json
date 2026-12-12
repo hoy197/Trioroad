@@ -1,0 +1,25 @@
+{
+  "appId": "com.trioroad.game",
+  "appName": "Trio Road",
+  "webDir": "www",
+  "backgroundColor": "#0e0a1d",
+  "android": {
+    "backgroundColor": "#0e0a1d"
+  },
+  "ios": {
+    "backgroundColor": "#0e0a1d",
+    "contentInset": "never"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1200,
+      "backgroundColor": "#0e0a1d",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#0e0a1d",
+      "overlaysWebView": true
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "trio-road",
+  "version": "1.0.0",
+  "description": "Trio Road - 4줄 리듬 게임",
+  "private": true,
+  "scripts": {
+    "sync": "npx cap sync",
+    "icons": "npx @capacitor/assets generate --iconBackgroundColor '#0e0a1d' --iconBackgroundColorDark '#0e0a1d' --splashBackgroundColor '#0e0a1d' --splashBackgroundColorDark '#0e0a1d'",
+    "android": "npx cap open android",
+    "ios": "npx cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/app": "^6.0.1",
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/ios": "^6.1.2",
+    "@capacitor/splash-screen": "^6.0.2",
+    "@capacitor/status-bar": "^6.0.1"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^6.1.2"
+  }
+}
